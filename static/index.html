@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaveDock — Free Universal Video, Image &amp; Document Downloader</title>
+    <meta
+      name="description"
+      content="Paste any link to download videos in multiple qualities (4K, 1080p, 720p), resize and convert images (JPG, PNG, WebP), and save PDFs, audio, and documents for free."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SaveDock — Download Anything From Any Link" />
+    <meta
+      property="og:description"
+      content="Free, fast, clean link downloader with video quality options, image format conversion, and direct document downloads."
+    />
+    <meta name="theme-color" content="#0b6e57" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%2312151c'/%3E%3Cpath d='M18 9v13m0 0l-5-5m5 5l5-5M11 26h14' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "SaveDock",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free universal link downloader for videos, images, audio, PDFs, and documents with quality and format selection."
+      }
+    </script>
+  </head>
+  <body>
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="/" data-route="/" class="brand" aria-label="SaveDock Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4v12" />
+              <polyline points="7 11 12 16 17 11" />
+              <path d="M5 20h14" />
+            </svg>
+          </span>
+          <span>SaveDock</span>
+        </a>
+
+        <nav id="main-nav" class="main-nav" aria-label="Primary">
+          <a href="/#features" data-anchor="features" class="nav-link" data-i18n="navFeatures">Features</a>
+          <a href="/#how-it-works" data-anchor="how-it-works" class="nav-link" data-i18n="navHow">How It Works</a>
+          <a href="/#formats" data-anchor="formats" class="nav-link" data-i18n="navFormats">Formats</a>
+          <a href="/#faq" data-anchor="faq" class="nav-link" data-i18n="navFaq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="ur">اردو</button>
+          </div>
+          <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-main"></main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="/" data-route="/" class="brand">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 4v12" />
+                  <polyline points="7 11 12 16 17 11" />
+                  <path d="M5 20h14" />
+                </svg>
+              </span>
+              <span>SaveDock</span>
+            </a>
+            <p data-i18n="footerBlurb">
+              A clean, fast, free universal link downloader for videos, images, audio, and documents — built with respect for privacy and copyright.
+            </p>
+          </div>
+
+          <div class="footer-links-group">
+            <div class="footer-col">
+              <h4 data-i18n="footerProduct">Product</h4>
+              <ul>
+                <li><a href="/#features" data-anchor="features" data-i18n="navFeatures">Features</a></li>
+                <li><a href="/#how-it-works" data-anchor="how-it-works" data-i18n="navHow">How It Works</a></li>
+                <li><a href="/#formats" data-anchor="formats" data-i18n="navFormats">Formats</a></li>
+                <li><a href="/#faq" data-anchor="faq" data-i18n="navFaq">FAQ</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4 data-i18n="footerLegal">Company &amp; Legal</h4>
+              <ul>
+                <li><a href="/about" data-route="/about" data-i18n="linkAbout">About Us</a></li>
+                <li><a href="/privacy" data-route="/privacy" data-i18n="linkPrivacy">Privacy Policy</a></li>
+                <li><a href="/terms" data-route="/terms" data-i18n="linkTerms">Terms of Service</a></li>
+                <li><a href="/dmca" data-route="/dmca" data-i18n="linkDmca">DMCA / Copyright</a></li>
+                <li><a href="/contact" data-route="/contact" data-i18n="linkContact">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span data-i18n="copyright">© 2026 SaveDock. All rights reserved.</span>
+          <span data-i18n="legalNotice">By using SaveDock, you agree to download only content that you own or have permission to save.</span>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="/static/js/config.js"></script>
+    <script src="/static/js/i18n.js"></script>
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>
